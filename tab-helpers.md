@@ -39,4 +39,15 @@ nb. as always the html elements and styling are independent of hooch, you can us
 ### tab_content(label)
 `label` the label connecting a content section to the tab trigger which opens it.
 
+## AJAX example (requires [thin_man](http://edraut.github.io/thin_man))
+```HTML+erb
+<ul <%= tab_set('account_sections', type: :ajax)%>>
+  <li href="http://example.com/users/123/profile" <%= tab_trigger('profile')%>>Profile</li>
+  <li href="http://example.com/users/123/orders" <%= tab_trigger('orders')%>>Orders</li>
+  <li href="http://example.com/users/123/friends" <%= tab_trigger('friends')%>>Friends</li>
+</ul>
 
+<div <%= tab_content('profile')%>> ...profile info here... </div>
+<div <%= tab_content('orders')%>> ...orders here...</div>
+<div <%= tab_content('friends')%>> ...friends here... </div>
+```
