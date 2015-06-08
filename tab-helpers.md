@@ -20,3 +20,14 @@
   These are the clickable elements which, when clicked, open an associated piece of content.
 3. The Tab Content <br>
   These are the content blocks controlled by the Tab Triggers
+
+## All the Options
+
+### tab_set(name, type: nil, default_tab: nil)
+* `name` the identifier for this set of tabs. Used as the key when adding history changes to the url.
+* `type` if set to `:ajax`, this will cause the tab content elements to be filled via ajax when tabs are clicked the first time.
+* `default_tab` this is the label of the tab to be loaded when the tab set is initialized.
+
+### tab_trigger
+
+
