@@ -42,9 +42,29 @@ nb. as always the html elements and styling are independent of hooch, you can us
 ## AJAX example (requires [thin_man](http://edraut.github.io/thin_man))
 ```HTML+erb
 <ul <%= tab_set('account_sections', type: :ajax)%>>
-  <li href="http://example.com/users/123/profile" <%= tab_trigger('profile')%>>Profile</li>
-  <li href="http://example.com/users/123/orders" <%= tab_trigger('orders')%>>Orders</li>
-  <li href="http://example.com/users/123/friends" <%= tab_trigger('friends')%>>Friends</li>
+  <li href="http://example.com/users/123/profile" <%= tab_trigger('profile')%>>
+    Profile
+  </li>
+  <li href="http://example.com/users/123/orders" <%= tab_trigger('orders')%>>
+    Orders
+  </li>
+  <li href="http://example.com/users/123/friends" <%= tab_trigger('friends')%>>
+    Friends
+  </li>
+</ul>
+
+<div <%= tab_content('profile')%>> ...profile info here... </div>
+<div <%= tab_content('orders')%>> ...orders here...</div>
+<div <%= tab_content('friends')%>> ...friends here... </div>
+```
+
+## Browser History Example
+
+```HTML+erb
+<ul <%= tab_set('account_section')%>>
+  <li <%= tab_trigger('profile', push_state: 'profile')%>>Profile</li>
+  <li <%= tab_trigger('orders', push_state: 'orders')%>>Orders</li>
+  <li <%= tab_trigger('friends', push_state: 'friends')%>>Friends</li>
 </ul>
 
 <div <%= tab_content('profile')%>> ...profile info here... </div>
