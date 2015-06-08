@@ -71,3 +71,5 @@ nb. as always the html elements and styling are independent of hooch, you can us
 <div <%= tab_content('orders')%>> ...orders here...</div>
 <div <%= tab_content('friends')%>> ...friends here... </div>
 ```
+
+In this example, when you click on 'Profile', the query string will be extended with `account_section=profile` and the new url pushed onto the browser history.
