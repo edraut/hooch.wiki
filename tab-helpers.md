@@ -20,6 +20,7 @@
   These are the clickable elements which, when clicked, open an associated piece of content.
 3. The Tab Content <br>
   These are the content blocks controlled by the Tab Triggers
+nb. as always the html elements and styling are independent of hooch, you can use any element or style you want for these. e.g. the tab triggers could be anchor tags or even just divs.
 
 ## All the Options
 
@@ -30,7 +31,12 @@
 
 `default_tab` this is the label of the tab to be loaded when the tab set is initialized.
 
-### tab_trigger(target_id, push_state: nil)
+### tab_trigger(target_label, push_state: nil)
+`target_label` the label of the content section to show when this tab is clicked.
 
+`push_state` the value to be used with the tab_set name key when adding history to the url (and the browser history)
+
+### tab_content(label)
+`label` the label connecting a content section to the tab trigger which opens it.
 
 
