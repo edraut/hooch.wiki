@@ -31,6 +31,6 @@
 `default_tab` this is the label of the tab to be loaded when the tab set is initialized.
 
 ### tab_trigger(target_id, push_state: nil)
-* 
+
 
 
