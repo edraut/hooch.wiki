@@ -49,3 +49,11 @@ If `type` is set to `:ajax`, the content will be pulled via ajax. This requires 
 The `expand_class` is added to the content element when it is expanded.
 
 The `collapse_class` is added to the content element when it is collapsed.
+
+## Trigger Class Example
+```HTML+erb
+<div <%= expander('full_description', expand_class: 'trigger-expanded')%>> Full Details </div>
+<div <%= collapsed('full_description')%>> This is where we put all the details that would clutter the page if we left them visible by default... </div>
+```
+In this example, the `trigger-expanded` class could change an :after side-arrow to a down-arrow, or it could change a '+' to a '-'. This allows you to use css to transition the trigger state.
+
