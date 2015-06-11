@@ -15,7 +15,7 @@ If no collapser is defined, the expander remains in place in both states and act
 
 ## All the Options
 
-```HTML+erb
+```ruby
 expander(label, expand_class: nil, collapse_class: nil)
 ```
 The `label` ties an expander to toggle-able content (either `expanded` or `collapsed` content).
