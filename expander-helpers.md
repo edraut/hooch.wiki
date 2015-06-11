@@ -25,7 +25,6 @@ The `expand_class` is added to the expander when the associated content is expan
 The `collapse_class` is added to the expander when the associated content is collapsed, and removed when the content is expanded. This option only applies when no collapser is used.
 
 <br>
-
 ```ruby
 collapser(label)
 ```
@@ -47,6 +46,7 @@ The `expand_class` is added to the content element when it is expanded.
 
 The `collapse_class` is added to the content element when it is collapsed.
 
+<br>
 ```ruby
 expanded(label, type: nil, expand_class: nil, collapse_class: nil)
 ```
