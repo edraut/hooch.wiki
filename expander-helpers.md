@@ -23,13 +23,11 @@ The `expand_class` is added to the expander when the associated content is expan
 
 The `collapse_class` is added to the expander when the associated content is collapsed, and removed when the content is expanded. This option only applies when no collapser is used.
 
-<br>
 #### collapser(label)
 The `label` ties a collapser to toggle-able content (either `expanded` or `collapsed` content).
 
 nb. if a collapser is used, no classes are necessary since the expander and collapser are alternately hidden/shown as triggers for expanding/collapsing.
 
-<br>
 #### collapsed(label, type: nil, expand_class: nil, collapse_class: nil)
 This helper will cause the toggle-able content to be collapsed initially.
 
@@ -41,7 +39,6 @@ The `expand_class` is added to the content element when it is expanded.
 
 The `collapse_class` is added to the content element when it is collapsed.
 
-<br>
 #### expanded(label, type: nil, expand_class: nil, collapse_class: nil)
 This helper will cause the toggle-able content to be expanded initially.
 
