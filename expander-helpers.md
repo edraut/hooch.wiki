@@ -24,6 +24,7 @@ The `expand_class` is added to the expander when the associated content is expan
 
 The `collapse_class` is added to the expander when the associated content is collapsed, and removed when the content is expanded. This option only applies when no collapser is used.
 
+
 ```ruby
 collapser(label)
 ```
