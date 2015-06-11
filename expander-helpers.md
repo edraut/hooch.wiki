@@ -32,6 +32,7 @@ collapser(label)
 The `label` ties a collapser to toggle-able content (either `expanded` or `collapsed` content).
 
 nb. if a collapser is used, no classes are necessary since the expander and collapser are alternately hidden/shown as triggers for expanding/collapsing.
+
 <br>
 ```ruby
 collapsed(label, type: nil, expand_class: nil, collapse_class: nil)
