@@ -1,0 +1,17 @@
+## Example
+```HTML+erb
+<div> This mid-century modern desk glows with a glorious meeting of stainless steel and rosewood.</div>
+<div <%= collapsed('full_description')%>> This is where we put a very long description of the desk that would clutter the page if we left it visible by default... </div>
+<div <%= expander('full_description')%>> See More </div>
+<div <%= collapser('full_description')%>> See Less </div>
+```
+
+## Expanders Consist of 2 or 3 parts
+1. Either a collapsed or an expanded section, which is the toggle-able content.
+2. An expander, which is the trigger to expand content when collapsed.
+3. An optional collapser, which is the trigger to collapse the content when expanded.
+
+If no collapser is defined, the expander remains in place in both states and acts as a toggle trigger.
+
+## All the Options
+
