@@ -24,19 +24,19 @@ nb. as always the html elements and styling are independent of hooch, you can us
 
 ## All the Options
 
-### tab_set(name, type: nil, default_tab: nil)
+#### tab_set(name, type: nil, default_tab: nil)
 `name` the identifier for this set of tabs. Used as the key when adding history changes to the url.
 
 `type` if set to `:ajax`, this will cause the tab content elements to be filled via ajax when tabs are clicked the first time.
 
 `default_tab` this is the label of the tab to be loaded when the tab set is initialized.
 
-### tab_trigger(target_label, push_state: nil)
+#### tab_trigger(target_label, push_state: nil)
 `target_label` the label of the content section to show when this tab is clicked.
 
 `push_state` the value to be used with the tab_set name key when adding history to the url (and the browser history)
 
-### tab_content(label)
+#### tab_content(label)
 `label` the label connecting a content section to the tab trigger which opens it.
 
 ## AJAX example (requires [thin_man](http://edraut.github.io/thin_man))
