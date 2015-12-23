@@ -52,18 +52,5 @@ nb. as always the html elements and styling are independent of hooch, you can us
 <section class="my_content_class" <%= tab_content('posts') %>></section>
 ```
 
-## Browser History Example
-
-```HTML+erb
-<ul <%= tab_set('account_section')%>>
-  <li <%= tab_trigger('profile', push_state: 'profile')%>>Profile</li>
-  <li <%= tab_trigger('orders', push_state: 'orders')%>>Orders</li>
-  <li <%= tab_trigger('friends', push_state: 'friends')%>>Friends</li>
-</ul>
-
-<div <%= tab_content('profile')%>> ...profile info here... </div>
-<div <%= tab_content('orders')%>> ...orders here...</div>
-<div <%= tab_content('friends')%>> ...friends here... </div>
-```
-
-In this example, when you click on 'Profile', the query string will be extended with `account_section=profile` and the new url pushed onto the browser history.
+__Browser History__
+In the above example, when you click on 'Profile', the query string will be extended with `user=profile` and the new url pushed onto the browser history. This means users can reload the page or share the link and come back to the tab they were on.
