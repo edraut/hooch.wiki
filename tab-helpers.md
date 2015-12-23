@@ -41,21 +41,15 @@ nb. as always the html elements and styling are independent of hooch, you can us
 
 ## AJAX example (requires [thin_man](http://edraut.github.io/thin_man))
 ```HTML+erb
-<ul <%= tab_set('account_sections', type: :ajax)%>>
-  <li href="http://example.com/users/123/profile" <%= tab_trigger('profile')%>>
-    Profile
-  </li>
-  <li href="http://example.com/users/123/orders" <%= tab_trigger('orders')%>>
-    Orders
-  </li>
-  <li href="http://example.com/users/123/friends" <%= tab_trigger('friends')%>>
-    Friends
-  </li>
+<ul <%= tab_set('user_tab', type: :ajax, default_tab: params[:user_tab] || 'profile') %> class="my_tab_class">
+  <li <%= tab_trigger('profile') %> href="<%= profile_user_path(user) %>>Profile</li>
+  <li <%= tab_trigger('friends') %> href="<%= friends_user_path(user) %>>Friends</li>
+  <li <%= tab_trigger('posts') %> href="<%= posts_user_path(user) %>>Posts</li>
 </ul>
 
-<div <%= tab_content('profile')%>> ...profile info here... </div>
-<div <%= tab_content('orders')%>> ...orders here...</div>
-<div <%= tab_content('friends')%>> ...friends here... </div>
+<section class="my_content_class" <%= tab_content('profile') %>></section>
+<section class="my_content_class" <%= tab_content('friends') %>></section>
+<section class="my_content_class" <%= tab_content('posts') %>></section>
 ```
 
 ## Browser History Example
