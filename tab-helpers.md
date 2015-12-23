@@ -53,4 +53,4 @@ nb. as always the html elements and styling are independent of hooch, you can us
 ```
 
 __Browser History__
-In the above example, when you click on 'Profile', the query string will be extended with `user=profile` and the new url pushed onto the browser history. This means users can reload the page or share the link and come back to the tab they were on.
+In the above example, when you click on 'Profile', the query string will be extended with `user_tab=profile` and the new url pushed onto the browser history. This means users can reload the page or share the link and come back to the tab they were on.
