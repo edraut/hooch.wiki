@@ -52,5 +52,8 @@ nb. as always the html elements and styling are independent of hooch, you can us
 <section class="my_content_class" <%= tab_content('posts') %>></section>
 ```
 
-__Browser History__
+## Browser History
+
+Hooch tabs build in browser history updates.
+
 In the above example, when you click on 'Profile', the query string will be extended with `user_tab=profile` and the new url pushed onto the browser history. This means users can reload the page or share the link and come back to the tab they were on.
