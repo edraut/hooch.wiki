@@ -22,7 +22,7 @@ gem 'hooch'
 <section class="my_content_class" <%= tab_content('posts') %>></section>
 ```
 
-## Behaviors
+## All the Available Behaviors
 * [[tabs|tab helpers]]
 * [[expand and collapse|expander helpers]]
 * [[removers and emptiers|remover helpers]]
