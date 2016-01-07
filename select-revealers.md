@@ -1,4 +1,9 @@
 ## Example
+```ruby
+class Task < ActiveRecord::Base
+  KINDS = ['Eat Apples','Wait for Godot','Paint Zamboni']
+end
+```
 
 ```HTML+erb
 <%= f.select :kind, Task::KINDS, {}, revealer(:task_kind) %>
