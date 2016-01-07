@@ -14,7 +14,7 @@ end
       revealer_option(:task_kind, trigger: 'Paint Zamboni') %>
 ```
 
-In the above example, different tasks have different associated fields that elaborate on the chosen task. If I choose `Paint Zamboni`, I should then be able to choose `color`, but `amount` and `hours` should not be visible anymore.
+In the above example, different tasks have different associated fields that elaborate on the chosen task. Assume we have denormalized the Task model for good reasons to include fields that depend on the value of the task field. If I choose `Paint Zamboni`, I would then be able to choose `color`, but `amount` and `hours` would not be visible anymore.
 
 ## There can be only one
 
