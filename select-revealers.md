@@ -1,4 +1,7 @@
 ## Example
+
+Use the `revealer_option` helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
+
 ```ruby
 class Task < ActiveRecord::Base
   KINDS = ['Eat Apples','Wait for Godot','Paint Zamboni']
@@ -16,7 +19,22 @@ end
 
 In the above example, different tasks have different associated fields that elaborate on the chosen task. Assume we have decided to denormalize the `Task` model to include fields that depend on the value of the task field. If I choose `Paint Zamboni`, I would then be able to choose `color`, but `amount` and `hours` would not be visible anymore.
 
+## The Helpers
+
+#### revealer(id)
+Use this helper to designate a select that should control the visibility of other elements.
+
+`id` - a string that connects this revealer to its subordinate elements
+
+#### revealer_option(id, trigger: <string>, trigger: <json array>)
+`id` - a string that matches one from a revealer, tying this option to said revealer.
+`trigger` - a value from the revealer which, when selected, will reveal this option.
+`triggers` - a json array of values, any of which can be selected on the revealer to reveal this option.
+
 ## There can be only one
 
 `highlander` - In some cases, the alternative revealable options must not all be in the form at the time it is submitted. In this case, add the `highlander` option.
 
+```HTML+erb
+
+```
