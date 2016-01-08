@@ -1,7 +1,5 @@
 ## Example
 
-Use the `revealer_option` helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
-
 ```ruby
 class Task < ActiveRecord::Base
   KINDS = ['Eat Apples','Wait for Godot','Paint Zamboni']
@@ -27,6 +25,8 @@ Use this helper to designate a select that should control the visibility of othe
 `id` - a string that connects this revealer to its subordinate elements
 
 #### revealer_option(id, trigger: <string>, trigger: <json array>)
+Use this helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
+
 `id` - a string that matches one from a revealer, tying this option to said revealer.
 `trigger` - a value from the revealer which, when selected, will reveal this option.
 `triggers` - a json array of values, any of which can be selected on the revealer to reveal this option.
