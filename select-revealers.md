@@ -52,6 +52,8 @@ Use this helper to designate a subordinate element that should show/hide based o
 
 In the example above, when the user chooses the vendor, hooch will display the products from the chosen vendor and move the product selects for the other vendors outside the form so they won't be submitted.
 
+It doesn’t matter where you render the revealer_options on the page. They will be automatically hidden and moved outside the form by hooch, and the selected one will be revealed in the target, as described below.
+
 #### revealer_target_attrs(id)
 
 `id` the id must match the id of a revealer. When the revealer is changed, the triggered option is moved into this DOM element.
