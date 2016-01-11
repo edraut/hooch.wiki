@@ -38,23 +38,21 @@ Use this helper to designate a subordinate element that should show/hide based o
 `highlander` - In some cases, the alternative revealable options must not all be in the form at the time it is submitted. In this case, add the `highlander` option.
 
 ```HTML+erb
-<%= form_for product do |f| %>
-  <%= f.select :terms_source, ['delegate','edit here'], {},
-      revealer(:terms_source, highlander: true) %>
+<%= form_for :transaction do |f| %>
+  <%= f.select :vendor, Vendor.all, {},
+      revealer(:vendor, highlander: true) %>
 
-  <div <%= revealer_target_attrs(:terms_source) %></div>
+  <div <%= revealer_target_attrs(:vendor) %></div>
 
-  <%= f.text_field :terms, revealer_option(:terms_source, trigger: 'edit here') %>
-
-  <div <%= revealer_option_attrs(:terms_source, trigger: 'delegate')>
-    Vendor Terms: <%= product.vendor.terms %>
-  </div>
+  <%= Vendor.all.each do |vendor| %>
+    <%= f.select :product, vendor.products, {}, revealer_option(:vendor, trigger: vendor.id) %>
+  <% end %>
 <% end %>
 ```
 
-In the example above, the user chooses the source for the terms for the product. If they choose 'delegate', it will simply display the terms from the product's vendor and move the terms field outside the form so it won't be submitted. If the user chooses 'edit here', the vendor terms will be hidden and moved outside the form, while the terms field will be displayed and placed inside the form for submittal. We assume that the product model only delegates to the vendor if the terms field is null, so that the terms must not be submitted and saved if they should be delegated to the vendor.
+In the example above, when the user chooses the vendor, hooch will display the products from the chosen vendor and move the product selects for the other vendors outside the form so they won't be submitted.
 
 #### revealer_target_attrs(id)
 
-`id` the id must match the id of a revealer. When the revealer is changed, the resulting option is moved into this DOM element.
+`id` the id must match the id of a revealer. When the revealer is changed, the triggered option is moved into this DOM element.
 
