@@ -49,4 +49,4 @@ Use this helper to designate a subordinate element that should show/hide based o
 
 ```
 
-In the example above, the user chooses the source for the terms for the product. If they choose 'delegate', it will simply display the terms from the product's vendor and move the terms field outside the form so it won't be submitted. If the user chooses 'edit here', the vendor terms will be hidden and moved outside the form, while the terms field will be displayed and placed inside the form for submittal.
+In the example above, the user chooses the source for the terms for the product. If they choose 'delegate', it will simply display the terms from the product's vendor and move the terms field outside the form so it won't be submitted. If the user chooses 'edit here', the vendor terms will be hidden and moved outside the form, while the terms field will be displayed and placed inside the form for submittal. We assume that the product model only delegates to the vendor if the terms field is null, so that the terms must not be submitted and saved if they should be delegated to the vendor.
