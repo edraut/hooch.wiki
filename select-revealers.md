@@ -42,7 +42,7 @@ Use this helper to designate a subordinate element that should show/hide based o
   <%= f.select :vendor, Vendor.all, {},
       revealer(:vendor, highlander: true) %>
 
-  <div <%= revealer_target_attrs(:vendor) %></div>
+  <div <%= revealer_target_attrs(:vendor) %> ></div>
 
   <%= Vendor.all.each do |vendor| %>
     <%= f.select :product, vendor.products, {}, revealer_option(:vendor, trigger: vendor.id) %>
