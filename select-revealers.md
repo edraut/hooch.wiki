@@ -38,5 +38,6 @@ Use this helper to designate a subordinate element that should show/hide based o
 `highlander` - In some cases, the alternative revealable options must not all be in the form at the time it is submitted. In this case, add the `highlander` option.
 
 ```HTML+erb
-<%= f.select :kind, Task::KINDS, {}, revealer(:task_kind) %>
+<%= f.select :terms_source, ['delegate','edit here'], {}, revealer(:task_kind, highlander: true) %>
+
 ```
