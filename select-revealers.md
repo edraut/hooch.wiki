@@ -38,15 +38,18 @@ Use this helper to designate a subordinate element that should show/hide based o
 `highlander` - In some cases, the alternative revealable options must not all be in the form at the time it is submitted. In this case, add the `highlander` option.
 
 ```HTML+erb
-<%= f.select :terms_source, ['delegate','edit here'], {},
+<%= form_for product do |f| %>
+  <%= f.select :terms_source, ['delegate','edit here'], {},
       revealer(:terms_source, highlander: true) %>
 
-<%= f.text_field :terms, revealer_option(:terms_source, trigger: 'edit here') %>
+  <div <%= revealer_target_attrs(:terms_source) %></div>
 
-<div <%= revealer_option_attrs(:terms_source, trigger: 'delegate')>
-  Vendor Terms: <%= product.vendor.terms %>
-</div>
+  <%= f.text_field :terms, revealer_option(:terms_source, trigger: 'edit here') %>
 
+  <div <%= revealer_option_attrs(:terms_source, trigger: 'delegate')>
+    Vendor Terms: <%= product.vendor.terms %>
+  </div>
+<% end %>
 ```
 
 In the example above, the user chooses the source for the terms for the product. If they choose 'delegate', it will simply display the terms from the product's vendor and move the terms field outside the form so it won't be submitted. If the user chooses 'edit here', the vendor terms will be hidden and moved outside the form, while the terms field will be displayed and placed inside the form for submittal. We assume that the product model only delegates to the vendor if the terms field is null, so that the terms must not be submitted and saved if they should be delegated to the vendor.
