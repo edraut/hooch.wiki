@@ -5,7 +5,7 @@
     glorious meeting of stainless steel and rosewood.</div>
 <div <%= collapsed('full_description')%>>
   This is where we put a very long description of the desk
-  that would clutter the page if we left it visible by default...
+  that would clutter the page if we left it visible by default.
 </div>
 <div <%= expander('full_description')%>> See More </div>
 <div <%= collapser('full_description')%>> See Less </div>
