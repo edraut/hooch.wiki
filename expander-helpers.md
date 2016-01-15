@@ -1,7 +1,7 @@
 ## Example
 ```HTML+erb
 <div>
-  This mid-century modern desk glows with a
+  This mid-century modern desk glows from a
     glorious meeting of stainless steel and rosewood.</div>
 <div <%= collapsed('full_description')%>>
   This is where we put a very long description of the desk
