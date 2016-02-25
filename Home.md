@@ -27,4 +27,6 @@ gem 'hooch'
 * [[expand and collapse|expander helpers]]
 * [[removers and emptiers|remover helpers]]
 * [[select revealers|select revealers]]
+* [[double-click preventers|double-click preventers]]
+
 
