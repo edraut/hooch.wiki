@@ -1,6 +1,6 @@
 ## Links
 
-### Example
+#### Example
 
 ```HTML+erb
 <%= link_to 'start long process', long_process_starter_path, prevent_double_click %>
@@ -10,7 +10,7 @@ This link will stop responding to clicks after the first one.
 
 ## Forms
 
-### Example
+#### Example
 
 ```HTML+erb
 <%= form_for payment do |f| %>
