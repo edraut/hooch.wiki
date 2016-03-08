@@ -28,5 +28,5 @@ gem 'hooch'
 * [[removers and emptiers|remover helpers]]
 * [[select revealers|select revealers]]
 * [[double-click preventers|double-click preventers]]
-
+* [[key bindings|key bindings]]
 
