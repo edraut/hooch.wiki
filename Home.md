@@ -29,4 +29,5 @@ gem 'hooch'
 * [[select revealers|select revealers]]
 * [[double-click preventers|double-click preventers]]
 * [[key bindings|key bindings]]
+* [[click and submit proxies|proxies]]
 
