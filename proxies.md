@@ -1,7 +1,5 @@
 ## Click Proxy
 
-#### Example
-
 ```HTML+erb
     <% if to_do.done? %>
       <%= ajax_link '', undo_to_do_path(to_do), {id: dom_id(to_do, :undo_link)} %>
@@ -18,8 +16,6 @@ Assuming this partial is swappable via AJAX, then checking the box will click th
 <sup>n.b. this example uses [Thin Man](https://github.com/edraut/thin-man/wiki) for AJAX behavior.</sup>
 
 ## Submit
-
-#### Example
 
 ```HTML+erb
 <%= form_for payment do |f| %>
