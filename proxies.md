@@ -4,10 +4,10 @@
 
 ```HTML+erb
     <% if to_do.done? %>
-      <%= ajax_link '', undo_to_do_path(to_do) %>
+      <%= ajax_link '', undo_to_do_path(to_do), {id: dom_id(to_do, :undo_link)} %>
       <input type="checkbox" <%= click_proxy(dom_target(to_do, :undo_link)) %> checked="checked">
     <% else %>
-      <%= ajax_link '', complete_manage_to_do_path(to_do) %>
+      <%= ajax_link '', complete_manage_to_do_path(to_do), {id: dom_id(to_do, :undo_link)} %>
       <input type="checkbox" <%= click_proxy(dom_target(to_do, :undo_link)) %>>
     <% end %>
     <%= to_do.description %>
