@@ -15,7 +15,7 @@
 
 Assuming this partial is swappable via AJAX, then checking the box will click the AJAX link to either complete or undo a to_do item. This allows you to click a link by clicking any other element you choose.
 
-> n.b. this example uses [Thin Man](https://github.com/edraut/thin-man/wiki) for AJAX behavior.
+<sup>n.b. this example uses [Thin Man](https://github.com/edraut/thin-man/wiki) for AJAX behavior.</sup>
 
 ## Submit
 
