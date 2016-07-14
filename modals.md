@@ -50,7 +50,7 @@ Keep in mind that the following styles are needed by hooch and should be left al
 * position
 * background-color
 
-###hooch-modal
+####hooch-modal
 * max-height
 * margin-top, margin-bottom
 * padding
