@@ -57,7 +57,7 @@ Keep in mind that the following styles are needed by hooch and should be left al
 * position, float
 
 ####hooch-dismiss
-* cursor (hooch sets this to 'pointer')
+* cursor
 
 ####hooch-content
 * overflow-y
