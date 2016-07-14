@@ -24,6 +24,7 @@ gem 'hooch'
 
 ## All the Available Behaviors
 * [[tabs|tab helpers]]
+* [[modals|modals]]
 * [[expand and collapse|expander helpers]]
 * [[removers and emptiers|remover helpers]]
 * [[select revealers|select revealers]]
