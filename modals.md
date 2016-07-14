@@ -1,6 +1,6 @@
 ## Example
 ```HTML+erb
-<a data-modal-trigger="true" data-content-target="#my_modal_content">privacy policy</a>
+<a <%= modal_trigger("#my_modal_content") %> >privacy policy</a>
 <div id="my_modal_content" style="display: none;">
   Our Privacy Policy...
 </div>
