@@ -19,10 +19,11 @@ In the above example, different tasks have different associated fields that elab
 
 ## The Helpers
 
-#### revealer(id)
+#### revealer(id, type: subclass)
 Use this helper to designate a select that should control the visibility of other elements.
 
 `id` - a string that connects this revealer to its subordinate elements
+`type` - a subclass for the revealer
 
 #### revealer_option(id, trigger: <string>, trigger: <json array>)
 Use this helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
