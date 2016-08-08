@@ -23,6 +23,7 @@ In the above example, different tasks have different associated fields that elab
 Use this helper to designate a select that should control the visibility of other elements.
 
 `id` - a string that connects this revealer to its subordinate elements
+
 `type` - a subclass for the revealer
 
 #### revealer_option(id, trigger: <string>, trigger: <json array>)
