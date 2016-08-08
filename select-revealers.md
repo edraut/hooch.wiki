@@ -28,7 +28,7 @@ Use this helper to designate a select that should control the visibility of othe
 
 #### revealer_attrs(id, type: subclass, highlander: boolean)
 
-Same as `revealer`, but generates raw html attributes instead of a ruby hash of attributes.
+Same as `revealer`, but generates raw html attributes instead of a ruby hash of attributes. Use this if you are not inside an ERB block.
 
 #### revealer_option(id, trigger: <string>, trigger: <json array>)
 Use this helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
