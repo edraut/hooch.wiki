@@ -12,6 +12,7 @@
 ```
 
 ## Expanders Consist of 2 or 3 parts
+
 1. Either a collapsed or an expanded section, which is the toggle-able content.
 2. An expander, which is the trigger to expand content when collapsed.
 3. An optional collapser, which is the trigger to collapse the content when expanded.
