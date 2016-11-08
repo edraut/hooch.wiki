@@ -10,7 +10,7 @@ gem 'hooch'
 
 ## Use it
 
-```HTML+ERB
+```HTML+erb
 <ul <%= tab_set('user_tab', type: :ajax, default_tab: params[:user_tab] || 'profile') %> class="my_tab_class">
   <li <%= tab_trigger('profile') %> href="<%= profile_user_path(user) %>>Profile</li>
   <li <%= tab_trigger('friends') %> href="<%= friends_user_path(user) %>>Friends</li>
