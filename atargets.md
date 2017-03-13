@@ -1,6 +1,6 @@
 ## Animate in-page anchor targets
 
-```HTML+ERB
+```HTML
 <a data-atarget href="#section-d'>secton-d</a>
 ```
 
