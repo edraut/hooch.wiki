@@ -20,6 +20,7 @@
   These are the clickable elements which, when clicked, open an associated piece of content.
 3. The Tab Content <br>
   These are the content blocks controlled by the Tab Triggers
+
 nb. as always the html elements and styling are independent of hooch, you can use any element or style you want for these. e.g. the tab triggers could be anchor tags or even just divs.
 
 ## All the Options
