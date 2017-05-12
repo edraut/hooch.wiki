@@ -38,28 +38,28 @@ This is the modal structure that hooch will use when you call on the modal behav
 
 Feel free to control the CSS of these elements from your css file.
 
-###CSS you need to set
+### CSS you need to set
 You need to set the background-color property on the `#hooch-modal` element to suit your design.
 
-###CSS you need to leave alone
+### CSS you need to leave alone
 Keep in mind that the following styles are needed by hooch and should be left alone, as they will be overridden.
 
-####hooch-mask
+#### hooch-mask
 * height
 * top, left, right, bottom
 * position
 * background-color
 
-####hooch-modal
+#### hooch-modal
 * max-height
 * margin-top, margin-bottom
 * padding
 * position, float
 
-####hooch-dismiss
+#### hooch-dismiss
 * cursor
 
-####hooch-content
+#### hooch-content
 * overflow-y
 * max-height
 * position, float
