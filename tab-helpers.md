@@ -58,3 +58,9 @@ nb. as always the html elements and styling are independent of hooch, you can us
 Hooch tabs build in browser history updates.
 
 In the above example, when you click on 'Profile', the query string will be extended with `user_tab=profile` and the new url pushed onto the browser history. This means users can reload the page or share the link and come back to the tab they were on.
+
+## Events
+Hooch fires two events for tabs that you can listen for.
+
+`tabTriggerClicked` fires on a tab trigger element as soon as it is clicked, before hooch does anything.
+`tabLoaded` fires on a tab trigger element after the associated tab is loaded.
