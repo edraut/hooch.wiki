@@ -63,4 +63,5 @@ In the above example, when you click on 'Profile', the query string will be exte
 Hooch fires two events for tabs that you can listen for.
 
 `tabTriggerClicked` fires on a tab trigger element as soon as it is clicked, before hooch does anything.
+
 `tabLoaded` fires on a tab trigger element after the associated tab is loaded.
