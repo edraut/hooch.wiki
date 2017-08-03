@@ -27,5 +27,5 @@ Use this helper to designate a checkbox that should be connected to the form des
 
 `toggle_form` - tells hooch to hide the form if all the checkboxes are deselected at the same time.
 
-#### fake_deselect
+#### fake_deselect_attrs
 Use this helper to tell hooch that clicking this element should deselect all the checkboxes associated with the enclosing form element.
