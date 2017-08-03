@@ -1,7 +1,7 @@
 ## Example
 
 ```HTML+erb
-<%= form_tag bulk_assign_manage_workorders_path, ajax_form_hash('#workorders_container', error_target: '#bulk_edit_wrapper').merge(method: :post, id: "workorder_bulk_edit_form", style: 'display: none;') do |f| %>
+<%= form_tag bulk_assign_manage_workorders_path, method: :post, id: "workorder_bulk_edit_form", style: 'display: none;' do |f| %>
   <%= select_tag :assignee_id, options_from_collection_for_select(@operations_users, :id, :short_name) %>
   <button type="submit">Bulk Assign</button>
   <a <%= fake_deselect_attrs %>>deselect all</a>
