@@ -30,7 +30,6 @@ Somewhere in the body of your page, you need to add the following HTML:
 <div id="hooch-mask" style="display: none;">
   <div id="hooch-modal">
     <div id="hooch-dismiss">×</div>
-    <div id="hooch-content"></div>
   </div>
 </div>
 ```
