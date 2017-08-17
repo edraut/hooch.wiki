@@ -48,18 +48,6 @@ Keep in mind that the following styles are needed by hooch and should be left al
 * height
 * top, left, right, bottom
 * position
-* background-color
-
-#### hooch-modal
-* max-height
-* margin-top, margin-bottom
-* padding
-* position, float
 
 #### hooch-dismiss
 * cursor
-
-#### hooch-content
-* overflow-y
-* max-height
-* position, float
