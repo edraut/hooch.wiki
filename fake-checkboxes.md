@@ -7,7 +7,7 @@
   <a <%= fake_deselect_attrs %>>deselect all</a>
 <% end &>
 
-<% @workorders.each do |workorder %>
+<% @workorders.each do |workorder| %>
   <div <%= fake_checkbox_attrs('#workorder_bulk_edit_form', 'workorder_ids[]', workorder.id, toggle_form: true) %> >
   </div>
   <%= workorder.description %>
