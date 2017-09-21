@@ -39,4 +39,4 @@ Add the `data-polymorphic-id` attribute to get the behavior.
   <%= render partial: 'show', collection: offering_kind.offerings, as: :offering %>
 </div>
 ```
-Your individual sort elements can now have differing classes and still be submitted correctly. The param will now be named `polymorphic_items`, and it will be up to you to split the dom_id string for each, figure out what type of thing it is, and sort it accordingly. 
+Your individual sort elements can now have differing classes and still be submitted correctly. The param will now be named `polymorphic_items`, and it will be up to you to split the dom_id string for each, figure out what type of thing it is, and sort it according to your sort logic.
