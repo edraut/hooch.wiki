@@ -34,3 +34,4 @@ gem 'hooch'
 * [[click and submit proxies|proxies]]
 * [[animate in-page anchor targets|animated anchors]]
 * [[bulk edit / fake checkboxes | fake checkboxes]]
+* [[sorters | sorters]]
