@@ -1,23 +1,26 @@
 ## Basic Example
 
-Set up the sorter container. Every direct child of this container will be treated as a sortable list element, so be sure not to include other non-sortable elements.
+### Set up the sorter container.
+Every direct child of this container will be treated as a sortable list element, so be sure not to include other non-sortable elements.
 ```HTML+erb
 <div data-sorter href="<%= update_all_offerings_path %>">
   <%= render partial: 'show', collection: offering_kind.offerings, as: :offering %>
 </div>
 ```
 
-Set up the sortable list elements. This assumes you've created a `drag-handle` class that displays your desired icon for letting the user know this element is draggable.
+###Set up the sortable list elements.
+If you don't include a child element with the `data-drag-handle` attribute, the entire element will be draggable.
 
 hooch will construct a params array for the list using the id. It assumes you use the same formatting as Rails' `dom_id` method. There is an option to have polymorphic ids for lists with disparate types, discussed later on this page.
 ```HTML+erb
 <div id="<%= dom_id offering %>">
   <%= offering.name %>
-  <div class="drag-handle"></div>
+  <div data-drag-handle>↕</div>
 </div>
 ```
 
-Create your update_all action in your controller. This assumes you've set up the custom route for this action.
+### Create your update_all action in your controller.
+This assumes you've set up the custom route for this action.
 ```ruby
 def update_all
   offerings = Offering.find(params[:offering])
@@ -33,7 +36,7 @@ Now when you drag the elements in the list around, they will automatically be re
 
 ## Polymorphic Example
 
-Add the `data-polymorphic-id` attribute to get the behavior.
+### Add the `data-polymorphic-id` attribute to get the behavior.
 ```HTML+erb
 <div data-sorter data-polymorphic-id="true" href="<%= update_all_offerings_path %>">
   <%= render partial: 'show', collection: offering_kind.offerings, as: :offering %>
