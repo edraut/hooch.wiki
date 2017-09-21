@@ -11,7 +11,7 @@ Every direct child of this container will be treated as a sortable list element,
 ### Set up the sortable list elements
 If you don't include a child element with the `data-drag-handle` attribute, the entire element will be draggable.
 
-hooch will construct a params array for the list using the id. It assumes you use the same formatting as Rails' `dom_id` method. There is an option to have polymorphic ids for lists with disparate types, discussed later on this page.
+hooch will construct a params array for the list named after the class portion of the dom_id string. It assumes you use the same formatting as Rails' `dom_id` method. There is an option to have polymorphic ids for lists with disparate types, discussed later on this page.
 ```HTML+erb
 <div id="<%= dom_id offering %>">
   <%= offering.name %>
