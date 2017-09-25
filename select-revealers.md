@@ -33,15 +33,15 @@ Same as `revealer`, but generates raw html attributes instead of a ruby hash of 
 #### revealer_option(id, trigger: <string>, triggers: <json array>)
 Use this helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
 
-#### revealer_option_attrs(id, trigger: <string>, triggers: <json array>)
-
-Same as `revealer_option`, but generates raw html attributes instead of a ruby hash of attributes. Use this if you are not inside an ERB block.
-
 `id` - a string that matches one from a revealer, tying this option to said revealer.
 
 `trigger` - a value from the revealer which, when selected, will reveal this option.
 
 `triggers` - a json array of values, any of which can be selected on the revealer to reveal this option.
+
+#### revealer_option_attrs(id, trigger: &lt;string&gt;, triggers: &lt;json array&gt;)
+
+Same as `revealer_option`, but generates raw html attributes instead of a ruby hash of attributes. Use this if you are not inside an ERB block.
 
 ## There can be only one
 
