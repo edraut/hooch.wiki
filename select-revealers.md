@@ -19,19 +19,23 @@ In the above example, different tasks have different associated fields that elab
 
 ## The Helpers
 
-#### revealer(id, type: subclass, highlander: boolean)
+#### revealer(id, highlander: boolean)
 Use this helper to designate a select that should control the visibility of other elements.
 
 `id` - a string that connects this revealer to its subordinate elements
 
 `type` - a subclass for the revealer
 
-#### revealer_attrs(id, type: subclass, highlander: boolean)
+#### revealer_attrs(id, highlander: boolean)
 
 Same as `revealer`, but generates raw html attributes instead of a ruby hash of attributes. Use this if you are not inside an ERB block.
 
-#### revealer_option(id, trigger: <string>, trigger: <json array>)
+#### revealer_option(id, trigger: <string>, triggers: <json array>)
 Use this helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
+
+#### revealer_option_attrs(id, trigger: <string>, triggers: <json array>)
+
+Same as `revealer_option`, but generates raw html attributes instead of a ruby hash of attributes. Use this if you are not inside an ERB block.
 
 `id` - a string that matches one from a revealer, tying this option to said revealer.
 
