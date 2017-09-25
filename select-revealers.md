@@ -30,7 +30,7 @@ Use this helper to designate a select that should control the visibility of othe
 
 Same as `revealer`, but generates raw html attributes instead of a ruby hash of attributes. Use this if you are not inside an ERB block.
 
-#### revealer_option(id, trigger: <string>, triggers: <json array>)
+#### revealer_option(id, trigger: &lt;string&gt;, triggers: &lt;json array&gt;)
 Use this helper to designate a subordinate element that should show/hide based on the selected value of the associated revealer.
 
 `id` - a string that matches one from a revealer, tying this option to said revealer.
