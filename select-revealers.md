@@ -1,3 +1,5 @@
+Works for both `<select>` tags and `<input type="checkbox">`
+
 ## Example
 
 ```ruby
