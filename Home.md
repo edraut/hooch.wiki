@@ -1,3 +1,5 @@
+![](https://silodrome.com/wp-content/uploads/2016/01/Copper-Moonshine-Still.jpg)
+
 Hooch is a library of javascript behaviors with Rails helpers. It is completely independent of your look-and-feel, you can bind a behavior to your own dom elements with your own css.
 
 ## Install It
