@@ -86,3 +86,19 @@ It doesn’t matter where you render the revealer_options on the page. They will
   Otters are both adorable and vicious. Don't piss an otter off.
 </div>
 ```
+
+## Check Boxes
+```HTML+erb
+<input type="checkbox" name="otter" <%= revealer_attrs(:otter) %>> Otter!
+<input type="checkbox" name="narwhal" <%= revealer_attrs(:narwhal) %>> Narwhal!
+
+<div <%= revealer_option_attrs(:narwhal, trigger: 'true')%> 
+   style="display: none;" >
+  Narwhals have snaggleteeth!
+</div>
+	
+<div <%= revealer_option_attrs(:otter, trigger: 'true')%>
+   style="display: none;" >
+  Otters are both adorable and vicious. Don't piss an otter off.
+</div>
+```
