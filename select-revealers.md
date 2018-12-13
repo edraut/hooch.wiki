@@ -72,14 +72,17 @@ It doesn’t matter where you render the revealer_options on the page. They will
 
 ## Radio Buttons
 
-```<input type="radio" name="animal" value="narwhal" <%= revealer_attrs(:animal) %>>
+```HTML+erb
+<input type="radio" name="animal" value="narwhal" <%= revealer_attrs(:animal) %>>
 <input type="radio" name="animal" value="otter" <%= revealer_attrs(:animal) %>>
 
-<div style="display: none;" <%= revealer_option_attrs(:animal, trigger: 'narwhal')%>>
+<div <%= revealer_option_attrs(:animal, trigger: 'narwhal')%> 
+   style="display: none;" >
   Narwhals have snaggleteeth!
 </div>
 	
-<div style="display: none;" <%= revealer_option_attrs(:animal, trigger: 'otter')%>>
+<div <%= revealer_option_attrs(:animal, trigger: 'otter')%>
+   style="display: none;" >
   Otters are both adorable and vicious. Don't piss an otter off.
 </div>
 ```
