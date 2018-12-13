@@ -70,3 +70,16 @@ It doesn’t matter where you render the revealer_options on the page. They will
 
 `id` the id must match the id of a revealer. When the revealer is changed, the triggered option is moved into this DOM element.
 
+## Radio Buttons
+
+```<input type="radio" name="animal" value="narwhal" <%= revealer_attrs(:animal) %>>
+<input type="radio" name="animal" value="otter" <%= revealer_attrs(:animal) %>>
+
+<div style="display: none;" <%= revealer_option_attrs(:animal, trigger: 'narwhal')%>>
+  Narwhals have snaggleteeth!
+</div>
+	
+<div style="display: none;" <%= revealer_option_attrs(:animal, trigger: 'otter')%>>
+  Otters are both adorable and vicious. Don't piss an otter off.
+</div>
+```
