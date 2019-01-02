@@ -11,7 +11,14 @@ In this example, clicking on the 'privacy policy' link will open the hooch modal
 ## Instant Modal
 
 ```HTML+erb
+<div <%= modal_now('#my_modal_content') ></div>
+<div id="my_modal_content">
+  This is an important message you must read before continuing.
+</div>
 ```
+
+This will open a modal as soon as this html is loaded into the browser, using the content from the element provided in the helper with a css selector.
+
 ## Ajax Modal
 
 #### In your view
