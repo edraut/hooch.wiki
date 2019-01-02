@@ -8,6 +8,10 @@
 
 In this example, clicking on the 'privacy policy' link will open the hooch modal with the content of the div with the id 'my_modal_content'.
 
+## Instant Modal
+
+```HTML+erb
+```
 ## Ajax Modal
 
 #### In your view
